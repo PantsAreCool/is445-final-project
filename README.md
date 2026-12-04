@@ -5,7 +5,7 @@
 IS 445 Final Project (Part 3): a data-journalism article built with Streamlit + Altair.
 **Author:** Panth Shah (group of 1)
 
-- Live app: *(add your streamlit.app URL here)*
+- Live app: *https://is445-final-project-perfect10premium.streamlit.app/*
 - Main file: [`app.py`](app.py)
 
 ## Data
