@@ -1,0 +1,9 @@
+year,category,cards_graded_millions,estimated,source
+2022,Trading card games (incl. Pokémon),4.7,True,"Estimated: GemRate's 2023 total (8.0M) was reported as +71% year over year"
+2022,Sports cards,9.6,True,"Estimated: GemRate's 2023 total (9.0M) was reported as -6% year over year"
+2023,Trading card games (incl. Pokémon),8.0,False,"GemRate 2023 Grading Year in Review, via Sports Illustrated (https://www.si.com/collectibles/news/psa-dominated-the-graded-card-market-again-in-2023)"
+2023,Sports cards,9.0,False,"GemRate 2023 Grading Year in Review, via Sports Illustrated (https://www.si.com/collectibles/news/psa-dominated-the-graded-card-market-again-in-2023)"
+2024,Trading card games (incl. Pokémon),8.6,False,"GemRate 2024 Grading Year in Review, via Sports Illustrated (https://www.si.com/collectibles/20-million-cards-were-graded-in-2024)"
+2024,Sports cards,11.4,False,"GemRate 2024 Grading Year in Review, via Sports Illustrated (https://www.si.com/collectibles/20-million-cards-were-graded-in-2024)"
+2025,Trading card games (incl. Pokémon),16.8,False,"GemRate 2025 Grading Year in Review, via Cllct (https://www.cllct.com/sports-collectibles/sports-cards/major-authenticators-graded-more-than-26-million-cards-in-2025)"
+2025,Sports cards,10.0,False,"GemRate 2025 Grading Year in Review, via Cllct (https://www.cllct.com/sports-collectibles/sports-cards/major-authenticators-graded-more-than-26-million-cards-in-2025)"
